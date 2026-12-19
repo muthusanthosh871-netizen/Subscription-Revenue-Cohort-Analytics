@@ -1,0 +1,11 @@
+Customer_ID,signup_date,Subscription_Plan,Monthly_Revenue,payment_status,acquisition_channel,region,yearly_revenue,Revenue_Category,Signup_Year,Signup_Month,Signup_Day,Yearly_Revenue,cancellation_date,Cohort_Month,Cohort_Index
+101,2025-01-05,Basic,299.0,Active,Organic,Chennai,3588,Low,2025,1,5,3588.0,,2025-01,1
+102,2025-01-12,Pro,599.0,Active,Referral,Bangalore,7188,Medium,2025,1,12,7188.0,,2025-01,1
+103,2025-02-03,Premium,999.0,Active,Paid Ads,Mumbai,11988,High,2025,2,3,11988.0,,2025-02,2
+104,2025-02-15,Basic,299.0,Cancelled,Organic,Chennai,3588,Low,2025,2,15,3588.0,,2025-02,2
+105,2025-03-01,Pro,599.0,Active,Referral,Delhi,7188,Medium,2025,3,1,7188.0,,2025-03,3
+106,2025-03-10,Premium,999.0,Active,Paid Ads,Mumbai,11988,High,2025,3,10,11988.0,,2025-03,3
+107,2025-04-05,Basic,299.0,Cancelled,Organic,Bangalore,3588,Low,2025,4,5,3588.0,,2025-04,4
+108,2025-04-12,Pro,599.0,Active,Referral,Chennai,7188,Medium,2025,4,12,7188.0,,2025-04,4
+109,2025-05-01,Premium,999.0,Active,Paid Ads,Delhi,11988,High,2025,5,1,11988.0,,2025-05,5
+110,2025-05-15,Basic,299.0,Active,Organic,Mumbai,3588,Low,2025,5,15,3588.0,,2025-05,5
